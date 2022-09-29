@@ -1,0 +1,4 @@
+- [Home](https://github.com/PROxZIMA/DarkSpider/wiki)
+- [Getting Started](https://github.com/PROxZIMA/DarkSpider/wiki/Getting-Started)
+- [How to Use](https://github.com/PROxZIMA/DarkSpider/wiki/How-to-Use)
+- [How to Contribute](https://github.com/PROxZIMA/DarkSpider/wiki/How-to-Contribute)
