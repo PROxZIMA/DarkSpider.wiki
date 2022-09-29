@@ -1,4 +1,4 @@
-## As Extractor:
+## As Extractor
 
 > **Note**
 >
@@ -50,7 +50,7 @@ $ python darkspider.py -i links.txt -f links_output
 ...
 ```
 
-## As Crawler:
+## As Crawler
 - Crawl the links of the webpage without the use of TOR, also show verbose output (really helpful):
 
 ```shell
@@ -90,7 +90,7 @@ $ python darkspider.py -v -u http://github.com/ -c -d 1 -p 1 -z ".*\.blog"
 [ INFO  ] Network Structure created :: github.com/network_structure.json
 ```
 
-## As Crawler + Extractor:
+## As Crawler + Extractor
 - You can crawl a page and also extract the webpages into a folder with a single command:
 
 ```shell
@@ -122,7 +122,7 @@ $ python darkspider.py -u http://github.com/ -c -e | grep '</html>'
 ...
 ```
 
-## As Crawler + Extractor + Keyword Search:
+## As Crawler + Extractor + Keyword Search
 - You can crawl a page, perform a keyword search and extract the webpages that match the findings into a folder with a single command:
 
 ```shell
@@ -135,7 +135,7 @@ $ python darkspider.py -v -u http://github.com/ -o github.html -y 0
 [ DEBUG ] http://github.com :: Yara match found!
 ```
 
-## Visualization of the Network Structure:
+## Visualization of the Network Structure
 - Provide `-s` argument to create graphs to gain [insights](https://github.com/PROxZIMA/DarkSpider/pull/13) from the generated data,
 
 ```shell
