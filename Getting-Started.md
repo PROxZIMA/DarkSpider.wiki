@@ -33,7 +33,7 @@ $ python darkspider.py -v -u http://github.com/ -c -d 2 -p 2
 [ INFO  ] Network Structure created :: github.com/network_structure.json
 ```
 
-## Installation:
+## Installation
 To install this script, you need to clone that repository:
 
 `git clone https://github.com/PROxZIMA/DarkSpider.git`
